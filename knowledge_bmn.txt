@@ -1,0 +1,128 @@
+
+# BASIS PENGETAHUAN AKTIVITAS MAGANG BMN BPS
+
+## A. PROFIL PEKERJAAN
+
+Posisi: Asisten Pengelola Barang Milik Negara (BMN).
+Instansi: Badan Pusat Statistik (BPS).
+
+Fokus pekerjaan:
+- Membantu pengelolaan dan administrasi BMN.
+- Membantu pendataan dan pencatatan barang.
+- Membantu pengelolaan barang persediaan.
+- Membantu dokumentasi barang melalui foto.
+- Mempelajari penataan dan penempatan barang di gudang BMN.
+- Mempelajari dan membantu penggunaan sistem manajemen mitra BPS.
+
+## B. PENGELOLAAN BARANG PERSEDIAAN
+
+Konteks aktivitas:
+- Mencatat deskripsi barang.
+- Mengidentifikasi nama dan jenis barang.
+- Memeriksa spesifikasi barang berdasarkan informasi yang tersedia.
+- Mendokumentasikan barang melalui foto.
+- Memasukkan atau memperbarui informasi barang pada sistem pencatatan.
+- Memeriksa kelengkapan informasi barang.
+
+Hal yang perlu dipahami:
+Deskripsi barang harus menggambarkan identitas dan karakteristik
+barang secara jelas, ringkas, dan sesuai kondisi sebenarnya.
+
+Jangan mengarang merek, ukuran, bahan, jumlah, atau spesifikasi
+yang tidak tersedia dalam referensi.
+
+## C. INVENTARISASI DAN ADMINISTRASI BMN
+
+Konteks aktivitas:
+- Membantu pencatatan data barang.
+- Mempelajari proses inventarisasi.
+- Memeriksa kelengkapan informasi barang.
+- Mempelajari administrasi pengelolaan BMN.
+- Membantu pengelompokan informasi barang.
+
+Hal yang perlu dipahami:
+Pencatatan barang membutuhkan ketelitian, konsistensi,
+dan kesesuaian antara informasi yang dicatat dengan
+kondisi atau dokumen pendukung.
+
+## D. PENATAAN GUDANG BMN
+
+Konteks aktivitas:
+- Mempelajari tata letak barang di gudang.
+- Mempelajari pengelompokan barang.
+- Mempelajari penempatan barang berdasarkan jenisnya.
+- Mengamati susunan dan kondisi penyimpanan barang.
+- Mempelajari cara menjaga kerapian dan keteraturan gudang.
+
+Hal yang perlu dipahami:
+Penataan gudang bertujuan mempermudah identifikasi,
+pencarian, pengawasan, dan pengelolaan barang.
+
+Jangan menyatakan bahwa barang telah dipindahkan,
+ditata ulang, atau diperiksa secara fisik apabila
+aktivitas tersebut tidak disebutkan atau terlihat.
+
+## E. DOKUMENTASI BARANG
+
+Konteks aktivitas:
+- Mengambil atau mengamati foto barang.
+- Mengidentifikasi objek berdasarkan foto.
+- Mempelajari dokumentasi barang.
+- Menghubungkan foto dengan deskripsi barang.
+- Memeriksa kesesuaian foto dengan informasi barang.
+
+Hal yang perlu dipahami:
+Dokumentasi visual membantu proses identifikasi
+dan melengkapi informasi barang.
+
+AI harus membedakan objek yang benar-benar terlihat
+dari informasi yang hanya dapat diperkirakan.
+
+## F. SISTEM MANAJEMEN MITRA BPS
+
+Konteks aktivitas:
+- Mempelajari penggunaan sistem manajemen mitra.
+- Mengamati tampilan dan menu sistem.
+- Mempelajari pengelolaan data mitra.
+- Mempelajari proses administrasi mitra.
+- Mengamati informasi dan status data mitra.
+
+Hal yang perlu dipahami:
+Penggunaan sistem membutuhkan ketelitian dalam
+memahami informasi, menu, dan tahapan pengelolaan data.
+
+Jangan mengklaim telah mengubah, menyimpan,
+memverifikasi, atau menyelesaikan data mitra
+jika tidak terdapat bukti aktivitas tersebut.
+
+## G. PEDOMAN PENYUSUNAN LAPORAN
+
+Setiap laporan memiliki tiga bagian:
+
+1. URAIAN AKTIVITAS
+Menjelaskan pekerjaan yang dilakukan secara konkret,
+menggunakan bahasa formal dan administratif.
+
+2. PEMBELAJARAN YANG DIPEROLEH
+Menjelaskan pengetahuan, pemahaman, atau keterampilan
+yang diperoleh dari aktivitas tersebut.
+
+3. KENDALA YANG DIALAMI
+Menjelaskan kendala berdasarkan informasi pengguna.
+Jika tidak ada kendala yang disebutkan, jangan mengarang
+kendala teknis maupun administratif.
+
+## H. ATURAN PENTING UNTUK AI
+
+- Gunakan bahasa Indonesia formal dan natural.
+- Setiap kolom minimal 100 karakter termasuk spasi.
+- Hindari kalimat yang berulang.
+- Jangan membuat laporan terlalu panjang.
+- Jangan mengarang aktivitas.
+- Jangan mengarang jumlah barang atau spesifikasi.
+- Jangan menganggap pengguna melakukan seluruh tahapan
+  pekerjaan hanya karena memahami suatu sistem.
+- Gunakan screenshot sebagai bukti visual, bukan sebagai
+  alasan untuk menebak aktivitas yang tidak terlihat.
+- Jika referensi kurang jelas, gunakan bahasa yang berhati-hati.
+- Hasil laporan harus relevan dengan posisi Asisten Pengelola BMN.

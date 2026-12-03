@@ -1,0 +1,598 @@
+
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080f1e">
+
+    <title>MagangHub × BPS | Generator Laporan</title>
+
+    <!-- Terapkan tema sebelum halaman dirender -->
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem("maganghub-theme");
+
+                document.documentElement.dataset.theme =
+                    savedTheme === "light" ? "light" : "dark";
+            } catch (error) {
+                document.documentElement.dataset.theme = "dark";
+            }
+        })();
+    </script>
+
+    <!-- CSS dari Vercel public -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<div class="ambient ambient-blue"></div>
+<div class="ambient ambient-green"></div>
+<div class="ambient ambient-orange"></div>
+
+<div class="container">
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="header glass">
+
+        <div class="brand">
+
+            <div class="brand-logos">
+
+                <img
+                    src="/images/logo-maganghub.png"
+                    alt="Logo MagangHub"
+                    class="logo-maganghub"
+                >
+
+                <span class="logo-divider">×</span>
+
+                <img
+                    src="/images/logo-bps.png"
+                    alt="Logo BPS Provinsi Kalimantan Timur"
+                    class="logo-bps"
+                >
+
+            </div>
+
+            <div class="brand-description">
+                <h1>MagangHub <span>× BPS</span></h1>
+                <p>Daily Report Assistant</p>
+            </div>
+
+        </div>
+
+        <div class="header-actions">
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                Sistem Aktif
+            </div>
+
+            <button
+                type="button"
+                id="themeToggle"
+                class="theme-toggle"
+                aria-label="Ganti tema"
+                title="Ganti tema"
+            >
+                <span id="themeIcon">☀</span>
+                <span id="themeLabel">Light Mode</span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                <span class="eyebrow-dot"></span>
+                ASISTEN LAPORAN HARIAN
+            </div>
+
+            <h2>
+                Dokumentasikan aktivitas,
+                <span>lebih mudah dengan AI.</span>
+            </h2>
+
+            <p>
+                Susun laporan kegiatan harian BMN secara lebih praktis.
+                Masukkan deskripsi atau foto aktivitas, lalu biarkan AI
+                membantu menyusun laporan dengan bahasa formal.
+            </p>
+
+            <div class="hero-tags">
+                <span>✦ AI Assistant</span>
+                <span>▣ Referensi Foto</span>
+                <span>▤ Ekspor Excel</span>
+            </div>
+
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+
+            <div class="visual-orbit orbit-one"></div>
+            <div class="visual-orbit orbit-two"></div>
+
+            <div class="visual-core">
+                <div class="visual-core-inner">M</div>
+            </div>
+
+            <div class="visual-particle particle-one"></div>
+            <div class="visual-particle particle-two"></div>
+            <div class="visual-particle particle-three"></div>
+
+        </div>
+
+    </section>
+
+
+    <main>
+
+        <!-- =================================================
+             GENERATOR LAPORAN
+        ================================================== -->
+
+        <section class="panel glass">
+
+            <div class="panel-heading">
+
+                <div>
+                    <span class="section-kicker">01 / GENERATOR</span>
+                    <h2>Buat Laporan Harian</h2>
+                    <p>Pilih sumber referensi untuk menyusun laporan.</p>
+                </div>
+
+                <div class="heading-icon">✦</div>
+
+            </div>
+
+
+            <!-- TAB -->
+
+            <div class="tabs">
+
+                <button
+                    class="tab-button active"
+                    data-tab="text"
+                    type="button"
+                >
+                    <span class="tab-icon">T</span>
+                    Referensi Teks
+                </button>
+
+                <button
+                    class="tab-button"
+                    data-tab="image"
+                    type="button"
+                >
+                    <span class="tab-icon">▧</span>
+                    Referensi Foto
+                </button>
+
+            </div>
+
+
+            <!-- REFERENSI TEKS -->
+
+            <div id="textTab" class="tab-content active">
+
+                <label for="textNote">
+                    Deskripsikan aktivitas hari ini
+                </label>
+
+                <textarea
+                    id="textNote"
+                    rows="5"
+                    placeholder="Contoh: Melakukan pencatatan barang persediaan dan mengidentifikasi spesifikasi barang..."
+                ></textarea>
+
+                <div class="form-footer">
+
+                    <span class="helper-text">
+                        Jelaskan aktivitas secara singkat dan jelas.
+                    </span>
+
+                    <button
+                        id="textGenerate"
+                        class="primary-button"
+                        type="button"
+                    >
+                        <span>✦</span>
+                        Generate Laporan
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- REFERENSI FOTO -->
+
+            <div id="imageTab" class="tab-content">
+
+                <label>Masukkan foto referensi</label>
+
+                <div id="pasteZone" class="paste-zone">
+
+                    <div class="upload-icon">↑</div>
+
+                    <h3>Unggah foto aktivitas</h3>
+
+                    <p>Paste gambar dengan Ctrl + V</p>
+                    <p>atau klik untuk memilih file</p>
+
+                    <span>
+                        JPG, PNG, WEBP, GIF · Maksimal 12 MB
+                    </span>
+
+                </div>
+
+                <input
+                    type="file"
+                    id="imageFile"
+                    accept="image/jpeg,image/png,image/webp,image/gif"
+                    hidden
+                >
+
+                <div
+                    id="previewContainer"
+                    class="preview-container hidden"
+                >
+
+                    <img id="preview" alt="Preview gambar">
+
+                    <div class="image-info">
+
+                        <span id="imageInfo"></span>
+
+                        <button
+                            id="removeImage"
+                            type="button"
+                        >
+                            Hapus gambar
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <label for="imageNote">
+                    Catatan tambahan (opsional)
+                </label>
+
+                <textarea
+                    id="imageNote"
+                    rows="3"
+                    placeholder="Tambahkan keterangan mengenai aktivitas pada foto..."
+                ></textarea>
+
+                <div class="form-footer">
+
+                    <span class="helper-text">
+                        Pastikan foto terlihat jelas.
+                    </span>
+
+                    <button
+                        id="imageGenerate"
+                        class="primary-button"
+                        type="button"
+                    >
+                        <span>✦</span>
+                        Generate dari Foto
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             HASIL LAPORAN
+        ================================================== -->
+
+        <section class="panel glass">
+
+            <div class="section-heading">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <span class="section-kicker">02 / OUTPUT</span>
+                        <h2>Hasil Laporan</h2>
+                        <p>Periksa dan sesuaikan hasil sebelum digunakan.</p>
+                    </div>
+
+                </div>
+
+                <button
+                    id="copyAll"
+                    class="secondary-button"
+                    type="button"
+                >
+                    ▣ Salin Semua
+                </button>
+
+            </div>
+
+
+            <!-- URAIAN AKTIVITAS -->
+
+            <div class="result-group">
+
+                <div class="result-heading">
+                    <label for="activity">Uraian Aktivitas</label>
+                    <span id="countActivity">0 karakter</span>
+                </div>
+
+                <textarea
+                    id="activity"
+                    rows="5"
+                    placeholder="Hasil uraian aktivitas akan muncul di sini..."
+                ></textarea>
+
+                <button
+                    class="copy-button"
+                    data-copy="activity"
+                    type="button"
+                >
+                    Salin Uraian
+                </button>
+
+            </div>
+
+
+            <!-- PEMBELAJARAN -->
+
+            <div class="result-group">
+
+                <div class="result-heading">
+                    <label for="learning">
+                        Pembelajaran yang Diperoleh
+                    </label>
+
+                    <span id="countLearning">0 karakter</span>
+                </div>
+
+                <textarea
+                    id="learning"
+                    rows="5"
+                    placeholder="Hasil pembelajaran akan muncul di sini..."
+                ></textarea>
+
+                <button
+                    class="copy-button"
+                    data-copy="learning"
+                    type="button"
+                >
+                    Salin Pembelajaran
+                </button>
+
+            </div>
+
+
+            <!-- KENDALA -->
+
+            <div class="result-group">
+
+                <div class="result-heading">
+                    <label for="obstacle">Kendala yang Dialami</label>
+                    <span id="countObstacle">0 karakter</span>
+                </div>
+
+                <textarea
+                    id="obstacle"
+                    rows="5"
+                    placeholder="Hasil kendala akan muncul di sini..."
+                ></textarea>
+
+                <button
+                    class="copy-button"
+                    data-copy="obstacle"
+                    type="button"
+                >
+                    Salin Kendala
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             RIWAYAT LAPORAN
+        ================================================== -->
+
+        <section class="panel glass">
+
+            <div class="section-heading">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <span class="section-kicker">03 / ARSIP</span>
+                        <h2>Riwayat Laporan</h2>
+                        <p>Daftar laporan yang pernah dibuat.</p>
+                    </div>
+
+                </div>
+
+                <button
+                    id="refreshHistory"
+                    class="secondary-button"
+                    type="button"
+                >
+                    ↻ Refresh
+                </button>
+
+            </div>
+
+
+            <!-- EKSPOR EXCEL -->
+
+            <div class="export-section">
+
+                <div class="export-title">
+
+                    <div class="export-icon">▤</div>
+
+                    <div>
+                        <h3>Ekspor Laporan ke Excel</h3>
+                        <p>Unduh arsip laporan untuk dokumentasi.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="export-filters">
+
+                    <div>
+                        <label for="exportStartDate">
+                            Dari tanggal
+                        </label>
+
+                        <input
+                            type="date"
+                            id="exportStartDate"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="exportEndDate">
+                            Sampai tanggal
+                        </label>
+
+                        <input
+                            type="date"
+                            id="exportEndDate"
+                        >
+                    </div>
+
+                </div>
+
+
+                <div class="export-actions">
+
+                    <button
+                        type="button"
+                        id="exportExcel"
+                        class="primary-button"
+                    >
+                        Ekspor Berdasarkan Tanggal
+                    </button>
+
+                    <button
+                        type="button"
+                        id="exportAllExcel"
+                        class="secondary-button"
+                    >
+                        Ekspor Semua Riwayat
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div id="historyList" class="history-list">
+                <p class="empty-message">Memuat riwayat...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-brand">
+            MagangHub <span>× BPS</span>
+        </div>
+
+        <p>
+            Asisten penyusunan laporan harian kegiatan BMN.
+        </p>
+
+        <span class="footer-caption">
+            AI-powered daily report assistant
+        </span>
+
+    </footer>
+
+
+    <!-- STATUS -->
+
+    <div id="statusMessage" class="status-message hidden"></div>
+
+</div>
+
+
+<!-- =========================================================
+     DARK MODE / LIGHT MODE
+========================================================= -->
+
+<script>
+    const themeToggle = document.getElementById("themeToggle");
+    const themeIcon = document.getElementById("themeIcon");
+    const themeLabel = document.getElementById("themeLabel");
+
+    function updateThemeButton() {
+        const isDark =
+            document.documentElement.dataset.theme === "dark";
+
+        themeIcon.textContent = isDark ? "☀" : "☾";
+        themeLabel.textContent = isDark ? "Light Mode" : "Dark Mode";
+
+        document.querySelector('meta[name="theme-color"]').content =
+            isDark ? "#080f1e" : "#edf3fa";
+    }
+
+    themeToggle.addEventListener("click", function () {
+
+        const currentTheme =
+            document.documentElement.dataset.theme;
+
+        const newTheme =
+            currentTheme === "dark" ? "light" : "dark";
+
+        document.documentElement.dataset.theme = newTheme;
+
+        try {
+            localStorage.setItem("maganghub-theme", newTheme);
+        } catch (error) {
+            // Tema tetap berlaku selama halaman terbuka.
+        }
+
+        updateThemeButton();
+
+    });
+
+    updateThemeButton();
+</script>
+
+
+<!-- JAVASCRIPT UTAMA DARI VERCEL PUBLIC -->
+
+<script src="/app.js"></script>
+
+</body>
+</html>
